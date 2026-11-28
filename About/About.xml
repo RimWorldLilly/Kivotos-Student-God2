@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Kivotos Student God2</name>
+  <author>Lilly</author>
+  <packageId>Lilly.KivotosStudentGod2</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>LotusLand.FPGBlueArchive</packageId>
+      <displayName>Characters - Blue Archive</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3284538085</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Lilly.cheatgenes</packageId>
+      <displayName>Cheat Genes By Lilly</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>LotusLand.FPGBlueArchive</li>
+    <li>Lilly.cheatgenes</li>
+  </loadAfter>
+  <description>Adds the God2 gene from Cheat Genes By Lilly to the KivotosStudent xenotype.
+
+Cheat Genes By Lilly의 God2 유전자를 KivotosStudent 이종형에 추가합니다.</description>
+</ModMetaData>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+ 
+  <XenotypeDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>KivotosStudentLilly</defName>
+    <label>Kivotos Student</label>
+    <description>The "students" of Kivotos, Which possess great physical strength and excellent attack, defense, and even regeneration abilities, and can withstand bullets and even tank shells. An ordinary student can withstand 30~90 rounds of 5.56×45mm NATO shells and only faint for 1 hour at most, while some elite-level students even have extraordinary special abilities.</description>
+    <descriptionShort>The "students" of Kivotos, Which possess great physical strength and excellent attack, defense, and even regeneration abilities.</descriptionShort>
+    <iconPath>UI/Icons/Xenotypes/Baseliner</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>WoundHealing_SuperFast</li>
+      <li>Ears_Human</li>
+      <li>Hands_Human</li>
+      <li>Nose_Human</li>
+      <li>Headbone_Human</li>
+      <li>Voice_Human</li>
+      <li>Body_Thin</li>
+      <li>Body_Standard</li>
+      <li>Superclotting</li>
+      <li>Deathless</li>
+      <li>Beard_NoBeardOnly</li>
+      <li>Hair_Grayless</li>
+      <li>AptitudeStrong_Shooting</li>
+      <li>AptitudeStrong_Melee</li>
+      <li>Pain_Reduced</li>
+      <li>Robust</li>
+      <li>MinTemp_LargeDecrease</li>
+      <li>MaxTemp_LargeIncrease</li>
+      <li>KivotosStudentBalance</li>
+      <li>god2</li>
+    </genes>
+  </XenotypeDef>
+
+
+</Defs>
