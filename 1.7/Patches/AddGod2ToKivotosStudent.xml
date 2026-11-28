@@ -1,9 +1,17 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <Operation Class="PatchOperationAdd">
+  <!-- <Operation Class="PatchOperationAdd">
     <xpath>Defs/XenotypeDef[defName="KivotosStudent"]/genes</xpath>
     <value>
       <li>God2</li>
+    </value>
+  </Operation> -->
+
+    <!-- Blue Archive 학생 기본 이종형을 Lilly 버전으로 변경 -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/FixedPawnGenerate.FixedPawnDef[@Name="BlueArchiveFixedPawnBase"]/xenotype</xpath>
+    <value>
+      <xenotype MayRequire="Ludeon.RimWorld.Biotech">KivotosStudentLilly</xenotype>
     </value>
   </Operation>
 </Patch>

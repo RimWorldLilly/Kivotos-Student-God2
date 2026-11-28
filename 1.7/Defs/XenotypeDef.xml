@@ -3,7 +3,7 @@
  
   <XenotypeDef MayRequire="Ludeon.RimWorld.Biotech">
     <defName>KivotosStudentLilly</defName>
-    <label>Kivotos Student</label>
+    <label>Kivotos Student Lilly</label>
     <description>The "students" of Kivotos, Which possess great physical strength and excellent attack, defense, and even regeneration abilities, and can withstand bullets and even tank shells. An ordinary student can withstand 30~90 rounds of 5.56×45mm NATO shells and only faint for 1 hour at most, while some elite-level students even have extraordinary special abilities.</description>
     <descriptionShort>The "students" of Kivotos, Which possess great physical strength and excellent attack, defense, and even regeneration abilities.</descriptionShort>
     <iconPath>UI/Icons/Xenotypes/Baseliner</iconPath>
@@ -28,7 +28,7 @@
       <li>MinTemp_LargeDecrease</li>
       <li>MaxTemp_LargeIncrease</li>
       <li>KivotosStudentBalance</li>
-      <li>god2</li>
+      <li>God2</li>
     </genes>
   </XenotypeDef>
 
