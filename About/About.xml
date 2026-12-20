@@ -12,15 +12,15 @@
       <displayName>Characters - Blue Archive</displayName>
       <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3284538085</steamWorkshopUrl>
     </li>
-    <li>
+    <!-- <li>
       <packageId>Lilly.cheatgenes</packageId>
       <displayName>Cheat Genes By Lilly</displayName>
       <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3825345607</steamWorkshopUrl>
-    </li>
+    </li> -->
   </modDependencies>
   <loadAfter>
     <li>LotusLand.FPGBlueArchive</li>
-    <li>Lilly.cheatgenes</li>
+    <!-- <li>Lilly.cheatgenes</li> -->
   </loadAfter>
   <description>Kivotos Student Xenotypes Change
 
