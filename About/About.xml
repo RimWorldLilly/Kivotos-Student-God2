@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>Kivotos Student God2</name>
+  <name>Kivotos Student Xenotypes change</name>
   <author>Lilly</author>
   <packageId>Lilly.KivotosStudentGod2</packageId>
   <supportedVersions>
@@ -21,9 +21,7 @@
     <li>LotusLand.FPGBlueArchive</li>
     <li>Lilly.cheatgenes</li>
   </loadAfter>
-  <description>Adds the God2 gene from Cheat Genes By Lilly to the KivotosStudent xenotype.
-
-Cheat Genes By Lilly의 God2 유전자를 KivotosStudent 이종형에 추가합니다.
+  <description>고정폰에 등록된 KivotosStudent를 KivotosStudentLilly로 변경
 
 개인적으로 쓸려고 만든거.</description>
-<modVersion>1.0.0</modVersion></ModMetaData>
+<modVersion>1.0.1</modVersion></ModMetaData>

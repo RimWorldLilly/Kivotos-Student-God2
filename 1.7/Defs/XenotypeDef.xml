@@ -28,7 +28,8 @@
       <li>MinTemp_LargeDecrease</li>
       <li>MaxTemp_LargeIncrease</li>
       <li>KivotosStudentBalance</li>
-      <li>God2</li>
+      <!-- <li>God2</li> -->
+      <!-- <li>LillyCustomGene</li> -->
     </genes>
   </XenotypeDef>
 
