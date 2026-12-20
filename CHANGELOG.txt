@@ -1,3 +1,8 @@
+v1.0.6
+- [문서] About.xml 설명을 현재 XML 패치와 활성 유전자 구성에 맞춰 한국어·영어로 전면 재작성
+- [안내] God2 및 LillyCustomGene가 현재 주석 처리되어 실제 이종형에 적용되지 않는 점을 명시
+- [출처] Characters - Blue Archive 및 Cheat Genes By Lilly의 창작마당 링크와 원본 제작자 표기
+
 v1.0.1
 
 ----------------------------------------
