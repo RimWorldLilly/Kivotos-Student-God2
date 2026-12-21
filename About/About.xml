@@ -1,8 +1,9 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Kivotos Student Xenotypes Change</name>
   <author>Lilly</author>
   <packageId>Lilly.KivotosStudentGod2</packageId>
+  <modIconPath>Lilly_64</modIconPath>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
@@ -101,5 +102,5 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3825345607
 
 Source code:
 https://github.com/RimWorldLilly/Kivotos-Student-God2</description>
-  <modVersion>1.0.6</modVersion>
+  <modVersion>1.0.8</modVersion>
 </ModMetaData>
