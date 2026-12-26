@@ -2,6 +2,7 @@
 <ModMetaData>
   <name>Kivotos Student Xenotypes Change</name>
   <author>Lilly</author>
+  <url>https://github.com/RimWorldLilly/Kivotos-Student-God2</url>
   <packageId>Lilly.KivotosStudentGod2</packageId>
   <modIconPath>Lilly_64</modIconPath>
   <supportedVersions>
@@ -112,5 +113,5 @@ https://github.com/RimWorldLilly/Kivotos-Student-God2
 Copyright holder: Copyright (C) 2026 Lilly
 License: GNU General Public License v3.0 only (GPL-3.0-only)
 Full license text: https://github.com/RimWorldLilly/Kivotos-Student-God2/blob/main/LICENSE</description>
-  <modVersion>1.0.9</modVersion>
+  <modVersion>1.0.10</modVersion>
 </ModMetaData>
