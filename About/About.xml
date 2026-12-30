@@ -19,10 +19,16 @@
       <displayName>Cheat Genes By Lilly</displayName>
       <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3825345607</steamWorkshopUrl>
     </li> -->
+      <li>
+      <packageId>LotusLand.FixedPawnGenerate</packageId>
+      <displayName>Fixed Pawn Generate</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3270351598</steamWorkshopUrl>
+    </li>
   </modDependencies>
   <loadAfter>
     <li>LotusLand.FPGBlueArchive</li>
     <!-- <li>Lilly.cheatgenes</li> -->
+      <li>LotusLand.FixedPawnGenerate</li>
   </loadAfter>
   <description>Kivotos Student Xenotypes Change
 
@@ -125,5 +131,5 @@ https://github.com/RimWorldLilly/Kivotos-Student-God2
 Copyright holder: Copyright (C) 2026 Lilly
 License: GNU General Public License v3.0 only (GPL-3.0-only)
 Full license text: https://github.com/RimWorldLilly/Kivotos-Student-God2/blob/main/LICENSE</description>
-  <modVersion>1.0.12</modVersion>
+  <modVersion>1.0.13</modVersion>
 </ModMetaData>
